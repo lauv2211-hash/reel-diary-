@@ -16,6 +16,8 @@ Reel Diary 正式版已发布：本仓库现为 App 发布仓库，网页端已�
 
 ## 截图
 
+截图仅为初版
+
 <p align="center">
   <img src="docs/b111989ecad3cad958524f555d1a71db.jpg" width="220" alt="首页">
   <img src="docs/4711cf606e16a4bed6c7db7d6db87354.jpg" width="220" alt="发现">
